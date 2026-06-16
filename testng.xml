@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<?? suite name="BankingAutomationTestSuite">
+    <test name="EndToEndBankingRegression">
+        <classes>
+            <class name="com.banking.tests.ui.LoanWorkflowTest"/>
+            <class name="com.banking.tests.api.BankingApiTest"/>
+        </classes>
+    </test>
+</??>
